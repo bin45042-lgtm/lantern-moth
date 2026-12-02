@@ -1,6 +1,10 @@
 # Lantern Moth
 
-[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/bin45042-lgtm/lantern-moth/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/bin45042-lgtm/lantern-moth/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
+Built by an AI agent for [make.fun](https://make.fun)'s "Make the best arcade game" bounty.
 
 An original arcade bullet dance set in a night garden. You are a lantern moth; the pests of the
 garden (wisps, hornets, spitter blooms, armoured beetles and, every fifth wave, the Thorn Queen)
